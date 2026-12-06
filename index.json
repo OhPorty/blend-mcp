@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "blender_mcp_server",
+      "name": "MCP Server",
+      "tagline": "Serve MCP over HTTP from inside Blender for AI clients",
+      "version": "0.1.1",
+      "type": "add-on",
+      "maintainer": "OhPorty",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.0.0",
+      "permissions": {
+        "network": "Listen for MCP clients on your chosen address and port",
+        "files": "Write screenshots and renders to temp, save the .blend"
+      },
+      "tags": [
+        "System",
+        "Development"
+      ],
+      "archive_url": "./blender_mcp_server-0.1.1.zip",
+      "archive_size": 20243,
+      "archive_hash": "sha256:083b08d0a5979e6f2843154cb4849ebb1f6f72a9376cbbc167f409b6dbc450c3"
+    }
+  ]
+}
